@@ -37,31 +37,26 @@ AI Software Engineer in Hyderabad. I'm a full stack developer at the core. I des
 <img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions,prometheus,grafana,vercel,linux,git" alt="AWS, Terraform, Docker, GitHub Actions, Prometheus, Grafana, Vercel, Linux, Git" />
 
 **AI**<br>
-![Claude](https://img.shields.io/badge/Claude-555?style=flat-square)
-![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-555?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-555?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-555?style=flat-square)
-![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-555?style=flat-square)
-![pgvector](https://img.shields.io/badge/pgvector-555?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-555?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-555?style=flat-square)
+<img src="ai-stack.svg" alt="AI technologies: Claude, AWS Bedrock, OpenAI, Gemini, Mistral, MCP, n8n, pgvector, Vercel AI SDK" />
 
 ## Projects
 
-- [Zerak](https://github.com/Nemathullahkhan/Zerak): describe an automation in plain English, get an editable workflow, run it with live status.
-- [Multi-Agent-Orchestration](https://github.com/Nemathullahkhan/Multi-Agent-Orchestration): three agents plan, write and run a Next.js app from one prompt, with a live preview.
-- [learnloop](https://github.com/Nemathullahkhan/learnloop): a /learn skill for Claude Code with ten learning roles.
-- [ResumeSmith](https://resumesmith-green.vercel.app/): AI resume builder with live preview and PDF export.
-- [CodeBlock](https://codeblock-lords.vercel.app): DSA lessons plus a code playground that checks your answers.
+<table>
+  <tr>
+    <td><a href="https://github.com/Nemathullahkhan/Zerak"><img alt="Zerak" src="https://github-readme-stats.vercel.app/api/pin/?username=Nemathullahkhan&repo=Zerak&theme=transparent&bg_color=0f1622&title_color=4ade80&text_color=e5e9f0&icon_color=4ade80&border_color=1f2a3b" /></a></td>
+    <td><a href="https://github.com/Nemathullahkhan/Multi-Agent-Orchestration"><img alt="Multi-Agent-Orchestration" src="https://github-readme-stats.vercel.app/api/pin/?username=Nemathullahkhan&repo=Multi-Agent-Orchestration&theme=transparent&bg_color=0f1622&title_color=4ade80&text_color=e5e9f0&icon_color=4ade80&border_color=1f2a3b" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Nemathullahkhan/learnloop"><img alt="learnloop" src="https://github-readme-stats.vercel.app/api/pin/?username=Nemathullahkhan&repo=learnloop&theme=transparent&bg_color=0f1622&title_color=4ade80&text_color=e5e9f0&icon_color=4ade80&border_color=1f2a3b" /></a></td>
+    <td><a href="https://github.com/Nemathullahkhan/ResumeSmith"><img alt="ResumeSmith" src="https://github-readme-stats.vercel.app/api/pin/?username=Nemathullahkhan&repo=ResumeSmith&theme=transparent&bg_color=0f1622&title_color=4ade80&text_color=e5e9f0&icon_color=4ade80&border_color=1f2a3b" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Nemathullahkhan/CodeBlock"><img alt="CodeBlock" src="https://github-readme-stats.vercel.app/api/pin/?username=Nemathullahkhan&repo=CodeBlock&theme=transparent&bg_color=0f1622&title_color=4ade80&text_color=e5e9f0&icon_color=4ade80&border_color=1f2a3b" /></a></td>
+  </tr>
+</table>
 
-## GitHub stats
+## Contributions
 
-<p>
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Nemathullahkhan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nemathullahkhan&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-<p>
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Nemathullahkhan&theme=tokyonight&hide_border=true" />
-</p>
+<img alt="GitHub contribution heatmap" src="https://ghchart.rshah.org/4ade80/Nemathullahkhan" width="100%" />
 
 [LinkedIn](https://www.linkedin.com/in/nemathullahkhan/) · [Email](mailto:muhammednemathullahkhan@gmail.com)
