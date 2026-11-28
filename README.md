@@ -49,18 +49,7 @@ I care about more than making things work. I care about building systems that ar
     <td><a href="https://github.com/Nemathullahkhan/Zerak"><img alt="Zerak" src="https://github-readme-stats.vercel.app/api/pin/?username=Nemathullahkhan&repo=Zerak&theme=transparent&bg_color=0f1622&title_color=4ade80&text_color=e5e9f0&icon_color=4ade80&border_color=1f2a3b" /></a></td>
     <td><a href="https://github.com/Nemathullahkhan/Multi-Agent-Orchestration"><img alt="Multi-Agent-Orchestration" src="https://github-readme-stats.vercel.app/api/pin/?username=Nemathullahkhan&repo=Multi-Agent-Orchestration&theme=transparent&bg_color=0f1622&title_color=4ade80&text_color=e5e9f0&icon_color=4ade80&border_color=1f2a3b" /></a></td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/Nemathullahkhan/learnloop"><img alt="learnloop" src="https://github-readme-stats.vercel.app/api/pin/?username=Nemathullahkhan&repo=learnloop&theme=transparent&bg_color=0f1622&title_color=4ade80&text_color=e5e9f0&icon_color=4ade80&border_color=1f2a3b" /></a></td>
-    <td><a href="https://github.com/Nemathullahkhan/ResumeSmith"><img alt="ResumeSmith" src="https://github-readme-stats.vercel.app/api/pin/?username=Nemathullahkhan&repo=ResumeSmith&theme=transparent&bg_color=0f1622&title_color=4ade80&text_color=e5e9f0&icon_color=4ade80&border_color=1f2a3b" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Nemathullahkhan/CodeBlock"><img alt="CodeBlock" src="https://github-readme-stats.vercel.app/api/pin/?username=Nemathullahkhan&repo=CodeBlock&theme=transparent&bg_color=0f1622&title_color=4ade80&text_color=e5e9f0&icon_color=4ade80&border_color=1f2a3b" /></a></td>
-  </tr>
 </table>
-
-## Contributions
-
-<img alt="GitHub contribution heatmap" src="https://ghchart.rshah.org/4ade80/Nemathullahkhan" width="100%" />
 
 ## Connect with me
 
