@@ -1,6 +1,9 @@
 <img src="hero-card.svg" alt="Muhammed Nemathullah Khan, AI Software Engineer" width="100%" />
 
-AI Software Engineer in Hyderabad. I'm a full stack developer at the core. I design the data model, build the API and the UI, add the AI where it helps, and take it all the way to production on AWS.
+Hey, I'm Muhammed 👋
+I'm an AI Software Engineer based in Hyderabad, India. I build software end to end, from designing data models and backend systems to crafting user interfaces, integrating AI, and deploying production-ready applications on AWS.
+
+I care about more than making things work. I care about building systems that are reliable, scalable, and useful in the real world.
 
 ## What I'm good at
 
