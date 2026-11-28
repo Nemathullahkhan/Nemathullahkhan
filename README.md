@@ -1,4 +1,4 @@
-<img src="hero.svg" alt="Muhammed Nemathullah Khan, AI Software Engineer" width="100%" />
+<img src="hero-card.svg" alt="Muhammed Nemathullah Khan, AI Software Engineer" width="100%" />
 
 AI Software Engineer in Hyderabad. I'm a full stack developer at the core. I design the data model, build the API and the UI, add the AI where it helps, and take it all the way to production on AWS.
 
