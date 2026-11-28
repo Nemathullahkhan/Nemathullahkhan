@@ -59,4 +59,8 @@ AI Software Engineer in Hyderabad. I'm a full stack developer at the core. I des
 
 <img alt="GitHub contribution heatmap" src="https://ghchart.rshah.org/4ade80/Nemathullahkhan" width="100%" />
 
-[LinkedIn](https://www.linkedin.com/in/nemathullahkhan/) · [Email](mailto:muhammednemathullahkhan@gmail.com)
+## Connect with me
+
+<a href="https://www.linkedin.com/in/nemathullahkhan/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48" /></a>
+&nbsp;
+<a href="mailto:muhammednemathullahkhan@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="48" /></a>
